@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KVK Battle & Swordland Summit League Participation - Kingdom 1269</title>
+    <title>KVK Battle Participation - Kingdom 1269</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -86,7 +86,7 @@
                     <img src="https://k1269.github.io/1269/images/IMG_3934.png" alt="Kingdom 1269 Logo" class="relative w-24 h-24 md:w-32 md:h-32 rounded-full border-2 border-amber-400 object-cover shadow-2xl bg-slate-950" onerror="this.src='https://placehold.co/150x150/131c2e/f59e0b?text=1269'">
                 </div>
                 <h1 class="mt-4 text-2xl md:text-4xl font-extrabold text-center tracking-wider gold-gradient-text uppercase drop-shadow-lg">
-                    KVK Battle & Swordland Summit League Participation
+                    KVK Battle Participation
                 </h1>
                 <p class="text-xs md:text-sm text-amber-200/80 font-medium tracking-widest mt-1 uppercase">Kingdom 1269 Strategic Operations</p>
             </div>
@@ -134,11 +134,9 @@
                                 <option value="" disabled selected>Select your alliance</option>
                                 <option value="APX">APX</option>
                                 <option value="SVG">SVG</option>
-                                <option value="NDT">NDT</option>
-                                <option value="WAR">WAR</option>
-                                <option value="DUN">DUN</option>
+                                <option value="PHX">PHX</option>
                                 <option value="69A">69A</option>
-                                <option value="DTM">DTM</option>
+                                
                             </select>
                         </div>
                     </div>
@@ -245,7 +243,7 @@
                             <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Communication Method <span class="text-amber-500">*</span></label>
                             <select id="kvk-communication" required class="w-full bg-slate-950 border border-slate-700 focus:border-amber-500 rounded-lg px-4 py-3 text-sm text-slate-100 focus:outline-none transition-all">
                                 <option value="" disabled selected>Select communication preference</option>
-                                <option value="Voice chat in Discord">Voice chat in Discord</option>
+                                <option value="Voice chat in Discord (Recomended) ">Voice chat in Discord (Recomended)</option>
                                 <option value="Reading instructions in game chat only">Reading instructions in game chat only</option>
                             </select>
                         </div>
@@ -256,17 +254,13 @@
                 <div class="space-y-4 pt-4">
                     <div class="border-b border-amber-500/30 pb-2 flex items-center gap-3">
                         <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 font-bold text-sm border border-amber-500/40">04</span>
-                        <h2 class="text-lg md:text-xl font-bold text-amber-400 tracking-wide">Swordland Summit League Agreement</h2>
+                        <h2 class="text-lg md:text-xl font-bold text-amber-400 tracking-wide">KvK participation Agreement</h2>
                     </div>
                     
-                    <p class="text-xs text-slate-300">I wish to participate in the Swordland Summit League and I am aware of and agree to the following terms:</p>
+                    <p class="text-xs text-slate-300">I wish to participate in the KvK Battle and I am aware of and agree to the following terms:</p>
 
                     <div class="space-y-3 pt-2">
-                        <label class="flex items-start gap-3 bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl hover:border-amber-500/50 transition-all cursor-pointer">
-                            <input type="checkbox" required name="summit-rule" class="mt-1 w-4 h-4 text-amber-500 bg-slate-900 border-slate-700 rounded focus:ring-amber-500">
-                            <span class="text-xs md:text-sm text-slate-200">I will be committed to attending all tournament rounds which will span for 6 weeks.</span>
-                        </label>
-
+                        
                         <label class="flex items-start gap-3 bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl hover:border-amber-500/50 transition-all cursor-pointer">
                             <input type="checkbox" required name="summit-rule" class="mt-1 w-4 h-4 text-amber-500 bg-slate-900 border-slate-700 rounded focus:ring-amber-500">
                             <span class="text-xs md:text-sm text-slate-200">I am committed to attending at least 15 minutes before each round to enter the kingdom alliance and quickly review the plan.</span>
@@ -274,7 +268,7 @@
 
                         <label class="flex items-start gap-3 bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl hover:border-amber-500/50 transition-all cursor-pointer">
                             <input type="checkbox" required name="summit-rule" class="mt-1 w-4 h-4 text-amber-500 bg-slate-900 border-slate-700 rounded focus:ring-amber-500">
-                            <span class="text-xs md:text-sm text-slate-200">I will be connected to the voice chat in Discord in every round.</span>
+                            <span class="text-xs md:text-sm text-slate-200">I will be connected to the voice chat in Discord or Reading the instructions in alliance chat.</span>
                         </label>
 
                         <label class="flex items-start gap-3 bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl hover:border-amber-500/50 transition-all cursor-pointer">
@@ -284,7 +278,7 @@
 
                         <label class="flex items-start gap-3 bg-slate-950/50 border border-slate-800 p-3.5 rounded-xl hover:border-amber-500/50 transition-all cursor-pointer">
                             <input type="checkbox" required name="summit-rule" class="mt-1 w-4 h-4 text-amber-500 bg-slate-900 border-slate-700 rounded focus:ring-amber-500">
-                            <span class="text-xs md:text-sm text-slate-200">Priority is collecting points for the kingdom, not personal points.</span>
+                            <span class="text-xs md:text-sm text-slate-200">Priority is collecting points for the kingdom, not personal points (Solo attacks will be allowed once we secure the victory and receive instructions to do so) .</span>
                         </label>
                     </div>
 
@@ -645,7 +639,7 @@
                 showModal("Access Denied", "Only authorized R4, R5, and NAP members can reset submissions.", true);
                 return;
             }
-            const confirmed = window.confirm("PERMANENT ACTION: This will permanently delete ALL KVK and Swordland survey submissions from the database. This cannot be undone. Continue?");
+            const confirmed = window.confirm("PERMANENT ACTION: This will permanently delete ALL KVK survey submissions from the database. This cannot be undone. Continue?");
             if (!confirmed) return;
 
             const resetBtn = document.querySelector('button[onclick="resetSubmissions()"]');
